@@ -13,8 +13,8 @@ android {
         applicationId = "dev.treefone.hud"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
 
         buildConfigField("String", "BASE_URL", "\"https://treefone-hud.treefone.workers.dev\"")
         buildConfigField("String", "REPO_URL", "\"https://github.com/voilucrd-lab/treefone-hud-app/releases/latest\"")
