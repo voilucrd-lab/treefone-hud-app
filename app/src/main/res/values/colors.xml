@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_teal">#0F766E</color>
+    <color name="brand_teal_bright">#2DD4BF</color>
+    <color name="brand_emerald">#22C55E</color>
+    <color name="brand_sky">#0EA5E9</color>
+    <color name="brand_purple">#7C3AED</color>
+    <color name="brand_blue">#2563EB</color>
+    <color name="brand_green">#16A34A</color>
+    <color name="badge_red">#EF4444</color>
+
+    <!-- Light Liquid Glass tokens matching treefone-hud -->
+    <color name="page_bg">#F1F5F3</color>
+    <color name="surface_bg">#FFFFFF</color>
+    <color name="card_glass">#D9FFFFFF</color>
+    <color name="card_stroke">#E6FFFFFF</color>
+    <color name="ink_primary">#151A19</color>
+    <color name="ink_secondary">#5B6B67</color>
+    <color name="accent">#0F766E</color>
+    <color name="accent_soft">#E4F3F0</color>
+    <color name="line">#DDE5E2</color>
+    <color name="nav_pill_bg">#E6FFFFFF</color>
+    <color name="nav_pill_stroke">#CFE6DF</color>
+    <color name="status_bar">#F1F5F3</color>
+    <color name="overlay_panel_bg">#EB101A18</color>
+    <color name="overlay_stroke">#452DD4BF</color>
+    <color name="overlay_ink">#E7F0EE</color>
+    <color name="white">#FFFFFF</color>
+</resources>

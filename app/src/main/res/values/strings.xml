@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TreeFone Hud</string>
+    <string name="notif_channel_notices">Thông báo TreeFone Hud</string>
+    <string name="notif_channel_notices_desc">Cảnh báo khi có thông báo mới từ web TreeFone Hud</string>
+    <string name="notif_channel_service">Cửa sổ nổi HUD</string>
+    <string name="notif_channel_service_desc">Duy trì bong bóng điều khiển nhanh TreeFone HUD trên màn hình</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_script">Script</string>
+    <string name="nav_mc">Minecraft</string>
+    <string name="nav_client">Client</string>
+    <string name="nav_hud">HUD</string>
+    <string name="offline_title">Không thể kết nối</string>
+    <string name="offline_desc">Kiểm tra lại kết nối mạng hoặc thử tải lại TreeFone Hud.</string>
+    <string name="retry">Thử lại</string>
+    <string name="hud_sheet_title">Bảng điều khiển HUD</string>
+    <string name="hud_sheet_sub">Tối ưu trải nghiệm khi dùng app &amp; chơi game</string>
+    <string name="keep_screen_title">Giữ sáng màn hình</string>
+    <string name="keep_screen_desc">Không tự tắt màn hình khi đang mở HUD</string>
+    <string name="overlay_title">Cửa sổ nổi (Floating HUD)</string>
+    <string name="overlay_desc">Hiện bong bóng kéo thả trên game để mở nhanh Script/MC/Client &amp; giữ sáng</string>
+    <string name="notify_title">Thông báo nền</string>
+    <string name="notify_desc">Tự kiểm tra thông báo mới từ web và báo đẩy trên điện thoại</string>
+    <string name="btn_downloads">Tải xuống</string>
+    <string name="btn_reload">Tải lại</string>
+    <string name="btn_clear_cache">Xoá cache</string>
+    <string name="btn_updates">Cập nhật</string>
+</resources>
